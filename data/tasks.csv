@@ -1,0 +1,201 @@
+task,priority
+Fix production checkout bug,High
+Resolve urgent payment outage,High
+Patch security vulnerability,High
+Investigate server crash,High
+Complete client report before deadline,High
+Respond to escalated customer complaint,High
+Deploy hotfix for login failure,High
+Restore database backup now,High
+Review legal contract due today,High
+Prepare board presentation for tomorrow,High
+Fix broken release pipeline,High
+Handle payroll issue immediately,High
+Submit compliance audit documents,High
+Call vendor about service outage,High
+Update incident response notes,High
+Repair failed nightly job,High
+Triage critical bug from support,High
+Finish tax filing before deadline,High
+Approve urgent budget request,High
+Notify team about system downtime,High
+Fix authentication bug blocking users,High
+Investigate data loss warning,High
+Send emergency customer update,High
+Prepare launch checklist due today,High
+Resolve production alert,High
+Patch broken API endpoint,High
+Fix failed payment webhook,High
+Escalate high priority support ticket,High
+Complete investor deck by noon,High
+Review privacy issue immediately,High
+Recover missing customer records,High
+Restart failed queue worker,High
+Fix app crash before demo,High
+Respond to CEO request today,High
+Investigate suspicious login activity,High
+Repair broken billing sync,High
+Submit urgent procurement approval,High
+Prepare disaster recovery update,High
+Resolve major client blocker,High
+Fix release blocker in mobile app,High
+Call legal about deadline risk,High
+Update customers about critical issue,High
+Restore failed production deployment,High
+Analyze urgent revenue drop,High
+Complete regulatory form today,High
+Fix broken password reset flow,High
+Investigate security alert,High
+Prepare urgent migration rollback plan,High
+Resolve database connection outage,High
+Submit final grant application tonight,High
+Fix customer data export failure,High
+Close incident action items today,High
+Handle urgent refund dispute,High
+Confirm launch readiness before deadline,High
+Patch critical dependency issue,High
+Respond to audit request immediately,High
+Fix broken SSO integration,High
+Prepare emergency stakeholder email,High
+Investigate failed production cron,High
+Resolve blocked enterprise renewal,High
+Repair monitoring alert flood,High
+Finish compliance training due today,High
+Approve hotfix release,High
+Fix urgent accessibility violation,High
+Escalate production latency issue,High
+Submit security questionnaire by deadline,High
+Fix broken signup flow,High
+Resolve failed data import,High
+Prepare customer apology message,High
+Prepare quarterly report,High
+Plan sprint backlog,Medium
+Schedule team meeting,Medium
+Write project proposal,Medium
+Prepare monthly metrics,Medium
+Update onboarding checklist,Medium
+Organize product feedback,Medium
+Review pull requests,Medium
+Create design brief,Medium
+Draft roadmap update,Medium
+Meet with marketing team,Medium
+Prepare budget forecast,Medium
+Review vendor options,Medium
+Update API documentation,Medium
+Plan release notes,Medium
+Write user research summary,Medium
+Schedule dentist appointment,Medium
+Book team lunch,Medium
+Review analytics dashboard,Medium
+Create training agenda,Medium
+Update project timeline,Medium
+Plan office supplies order,Medium
+Prepare weekly status report,Medium
+Review sales pipeline,Medium
+Draft customer survey,Medium
+Organize workshop materials,Medium
+Update feature requirements,Medium
+Schedule performance review,Medium
+Review contract draft,Medium
+Prepare demo script,Medium
+Clean up backlog tickets,Medium
+Create onboarding email,Medium
+Update meeting notes,Medium
+Plan webinar agenda,Medium
+Review competitor research,Medium
+Prepare hiring scorecard,Medium
+Write release checklist,Medium
+Update architecture diagram,Medium
+Schedule stakeholder review,Medium
+Prepare product FAQ,Medium
+Review team capacity,Medium
+Draft partnership proposal,Medium
+Update CRM records,Medium
+Plan customer interview,Medium
+Create QA test plan,Medium
+Review campaign copy,Medium
+Prepare invoice summary,Medium
+Update risk register,Medium
+Schedule training session,Medium
+Draft migration plan,Medium
+Review support trends,Medium
+Prepare project retrospective,Medium
+Update workflow documentation,Medium
+Plan quarterly objectives,Medium
+Create team survey,Medium
+Review onboarding feedback,Medium
+Prepare vendor comparison,Medium
+Schedule roadmap workshop,Medium
+Update data dictionary,Medium
+Draft internal announcement,Medium
+Review expense report,Medium
+Prepare product metrics summary,Medium
+Plan database maintenance,Medium
+Write acceptance criteria,Medium
+Update shared calendar,Medium
+Review newsletter draft,Medium
+Read industry newsletter,Low
+Watch product tutorial,Low
+Update personal notes,Low
+Clean desk drawer,Low
+Organize bookmarks,Low
+Browse conference schedule,Low
+Read saved article,Low
+Watch recorded webinar,Low
+Update profile photo,Low
+Archive old emails,Low
+Sort desktop files,Low
+Review optional blog post,Low
+Listen to design podcast,Low
+Update reading list,Low
+Clean downloads folder,Low
+Browse team photos,Low
+Read documentation examples,Low
+Watch coding video,Low
+Organize Slack channels,Low
+Update browser extensions,Low
+Skim product changelog,Low
+Review optional training,Low
+Clean old meeting notes,Low
+Sort personal tasks,Low
+Read community forum,Low
+Watch keynote recording,Low
+Update playlist,Low
+Browse design inspiration,Low
+Archive completed tasks,Low
+Clean notification settings,Low
+Read company blog,Low
+Watch coffee chat recording,Low
+Organize screenshots,Low
+Update local bookmarks,Low
+Skim newsletter archive,Low
+Review old brainstorm notes,Low
+Clean unused labels,Low
+Watch optional demo,Low
+Read low priority memo,Low
+Update workspace theme,Low
+Browse learning resources,Low
+Organize reference links,Low
+Clean sample files,Low
+Read saved documentation,Low
+Watch short tutorial,Low
+Update personal checklist,Low
+Archive duplicate notes,Low
+Skim market news,Low
+Organize browser tabs,Low
+Read optional product update,Low
+Watch internal recording,Low
+Clean old calendar invites,Low
+Update draft ideas list,Low
+Browse template gallery,Low
+Read team wiki page,Low
+Watch design critique video,Low
+Organize code snippets,Low
+Update learning tracker,Low
+Skim release blog,Low
+Clean unused folders,Low
+Read bookmarked case study,Low
+Watch productivity tips,Low
+Organize reading queue,Low
+Update personal goals,Low
+Archive outdated bookmarks,Low

@@ -1,0 +1,42 @@
+{
+  "dataset": "/Users/yan18/IdeaProjects/smart-todo-apis/data/tasks.csv",
+  "model": "/Users/yan18/IdeaProjects/smart-todo-apis/models/priority_model.joblib",
+  "total_examples": 200,
+  "train_examples": 150,
+  "test_examples": 50,
+  "accuracy": 0.8,
+  "minimum_required_accuracy": 0.7,
+  "classification_report": {
+    "High": {
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.9090909090909091,
+      "support": 18.0
+    },
+    "Low": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.8,
+      "support": 16.0
+    },
+    "Medium": {
+      "precision": 0.8181818181818182,
+      "recall": 0.5625,
+      "f1-score": 0.6666666666666666,
+      "support": 16.0
+    },
+    "accuracy": 0.8,
+    "macro avg": {
+      "precision": 0.8282828282828283,
+      "recall": 0.7986111111111112,
+      "f1-score": 0.7919191919191918,
+      "support": 50.0
+    },
+    "weighted avg": {
+      "precision": 0.8351515151515152,
+      "recall": 0.8,
+      "f1-score": 0.7966060606060605,
+      "support": 50.0
+    }
+  }
+}

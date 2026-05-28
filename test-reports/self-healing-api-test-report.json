@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "generated_at": "2026-05-28T12:03:07.169731+00:00",
+  "target": "http://localhost:5000",
+  "primary_field": "priority",
+  "fallback_fields": [
+    "level",
+    "urgency",
+    "rank"
+  ],
+  "health": {
+    "status": "ok"
+  },
+  "warnings": [
+    "Expected field 'priority' was missing; used fallback field 'rank'.",
+    "Expected field 'priority' was missing; used fallback field 'rank'.",
+    "Expected field 'priority' was missing; used fallback field 'rank'."
+  ],
+  "fallback_logs": [
+    "Prepare quarterly report: Primary field 'priority' is missing.",
+    "Prepare quarterly report: Trying fallback field 'level'.",
+    "Prepare quarterly report: Trying fallback field 'urgency'.",
+    "Prepare quarterly report: Trying fallback field 'rank'.",
+    "Prepare quarterly report: Using fallback field 'rank'.",
+    "Resolve urgent production bug before deadline: Primary field 'priority' is missing.",
+    "Resolve urgent production bug before deadline: Trying fallback field 'level'.",
+    "Resolve urgent production bug before deadline: Trying fallback field 'urgency'.",
+    "Resolve urgent production bug before deadline: Trying fallback field 'rank'.",
+    "Resolve urgent production bug before deadline: Using fallback field 'rank'.",
+    "Read newsletter: Primary field 'priority' is missing.",
+    "Read newsletter: Trying fallback field 'level'.",
+    "Read newsletter: Trying fallback field 'urgency'.",
+    "Read newsletter: Trying fallback field 'rank'.",
+    "Read newsletter: Using fallback field 'rank'."
+  ],
+  "predictions": [
+    {
+      "task": "Prepare quarterly report",
+      "priority": "High",
+      "confidence": 0.821,
+      "field_used": "rank",
+      "used_fallback": true,
+      "warning": "Expected field 'priority' was missing; used fallback field 'rank'.",
+      "fallback_logs": [
+        "Primary field 'priority' is missing.",
+        "Trying fallback field 'level'.",
+        "Trying fallback field 'urgency'.",
+        "Trying fallback field 'rank'.",
+        "Using fallback field 'rank'."
+      ],
+      "raw_response": {
+        "confidence": 0.821,
+        "rank": "High"
+      }
+    },
+    {
+      "task": "Resolve urgent production bug before deadline",
+      "priority": "High",
+      "confidence": 0.982,
+      "field_used": "rank",
+      "used_fallback": true,
+      "warning": "Expected field 'priority' was missing; used fallback field 'rank'.",
+      "fallback_logs": [
+        "Primary field 'priority' is missing.",
+        "Trying fallback field 'level'.",
+        "Trying fallback field 'urgency'.",
+        "Trying fallback field 'rank'.",
+        "Using fallback field 'rank'."
+      ],
+      "raw_response": {
+        "confidence": 0.982,
+        "rank": "High"
+      }
+    },
+    {
+      "task": "Read newsletter",
+      "priority": "Low",
+      "confidence": 0.9288,
+      "field_used": "rank",
+      "used_fallback": true,
+      "warning": "Expected field 'priority' was missing; used fallback field 'rank'.",
+      "fallback_logs": [
+        "Primary field 'priority' is missing.",
+        "Trying fallback field 'level'.",
+        "Trying fallback field 'urgency'.",
+        "Trying fallback field 'rank'.",
+        "Using fallback field 'rank'."
+      ],
+      "raw_response": {
+        "confidence": 0.9288,
+        "rank": "Low"
+      }
+    }
+  ]
+}
